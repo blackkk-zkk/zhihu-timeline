@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note: the Zhihu answer excerpts, links, timestamps and vote counts under
-server/data/ are excerpts of public Zhihu answers. Their copyright belongs to
-the original authors. They are included for demonstration only and are NOT
-covered by this license.

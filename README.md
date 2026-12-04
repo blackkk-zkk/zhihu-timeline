@@ -55,6 +55,7 @@ docs/                计划书、部署说明、改进方向
 - [改进方向](docs/改进方向.md)：想过、但还没做的功能，欢迎挑着做。
 - [数据说明](server/data/README.md)：每个数据文件是什么、谁维护、哪些不能手改。
 - [AGENTS.md](AGENTS.md)：参与开发的规矩，人和 AI 助手都请先读这份。
+- [改进版](variants/README.md)：每个人的改进版放在 `variants/` 下，原版不动。
 
 ## 数据与版权
 
