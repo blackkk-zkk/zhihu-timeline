@@ -1,0 +1,9 @@
+node_modules/
+demo/web/dist/
+demo/preview/
+demo/static-site/
+.env*
+!.env.example
+*.local.*
+*.log
+.DS_Store

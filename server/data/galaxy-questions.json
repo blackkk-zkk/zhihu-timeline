@@ -1,0 +1,2150 @@
+[
+  {
+    "id": "552629698",
+    "title": "都说计算机今年炸了，究竟炸到什么程度呢？",
+    "url": "https://www.zhihu.com/question/552629698",
+    "category": "tech",
+    "priority": 1,
+    "createdAt": "2022-09-09",
+    "createdAtSource": "provided",
+    "answerCount": 1434,
+    "followerCount": 10962,
+    "viewCount": 41675320,
+    "questionLikeCount": 267,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/552629698",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 1434,
+      "followerCount": 11000,
+      "viewCount": 41680000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 1180
+    },
+    "fetchedAt": "2026-12-03T05:46:44.876Z",
+    "answersByYear": {
+      "2022": 166,
+      "2023": 63,
+      "2024": 20,
+      "2026": 5
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 131,
+    "sameQuestionDatedAnchors": 23,
+    "topVoted": [
+      {
+        "id": "2690052522",
+        "createdAt": 1664166452,
+        "voteup": 5728
+      },
+      {
+        "id": "2670057243",
+        "createdAt": 1662951275,
+        "voteup": 4666
+      },
+      {
+        "id": "3436366767",
+        "createdAt": 1710849825,
+        "voteup": 2419
+      },
+      {
+        "id": "2672479327",
+        "createdAt": 1663083960,
+        "voteup": 2382
+      },
+      {
+        "id": "2939327376",
+        "createdAt": 1678960620,
+        "voteup": 1814
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 254,
+      "enumeratedAnswers": 250,
+      "successfulPages": 5,
+      "paginationComplete": false,
+      "exactDates": 23,
+      "estimatedDates": 231,
+      "unplaced": 0,
+      "sum": 254,
+      "answerCountDelta": 1180,
+      "withVoteup": 23,
+      "withExactDateAndVoteup": 23
+    }
+  },
+  {
+    "id": "22937279",
+    "title": "程序员工作只能做到 35 岁吗？之后的路是怎么走的呢？",
+    "url": "https://www.zhihu.com/question/22937279",
+    "category": "tech",
+    "priority": 1,
+    "createdAt": "2014-03-05",
+    "createdAtSource": "provided",
+    "answerCount": 352,
+    "followerCount": 5418,
+    "viewCount": 2443014,
+    "questionLikeCount": 102,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/22937279",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 352,
+      "followerCount": 5418,
+      "viewCount": 2440000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 53
+    },
+    "fetchedAt": "2026-12-03T05:49:03.376Z",
+    "answersByYear": {
+      "2014": 32,
+      "2015": 45,
+      "2016": 11,
+      "2017": 16,
+      "2018": 10,
+      "2019": 15,
+      "2020": 17,
+      "2021": 17,
+      "2022": 16,
+      "2023": 42,
+      "2024": 66,
+      "2025": 11,
+      "2026": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2647,
+    "sameQuestionDatedAnchors": 44,
+    "topVoted": [
+      {
+        "id": "44153363",
+        "createdAt": 1428421225,
+        "voteup": 1641
+      },
+      {
+        "id": "3212567357",
+        "createdAt": 1694768805,
+        "voteup": 1078
+      },
+      {
+        "id": "34409824",
+        "createdAt": 1417512060,
+        "voteup": 864
+      },
+      {
+        "id": "34483403",
+        "createdAt": 1417605333,
+        "voteup": 753
+      },
+      {
+        "id": "867801461",
+        "createdAt": 1571870407,
+        "voteup": 391
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 299,
+      "enumeratedAnswers": 299,
+      "successfulPages": 6,
+      "paginationComplete": false,
+      "exactDates": 44,
+      "estimatedDates": 255,
+      "unplaced": 0,
+      "sum": 299,
+      "answerCountDelta": 53,
+      "withVoteup": 44,
+      "withExactDateAndVoteup": 44
+    }
+  },
+  {
+    "id": "39813913",
+    "title": "程序员到底有多累、多辛苦？",
+    "url": "https://www.zhihu.com/question/39813913",
+    "category": "tech",
+    "createdAt": "2016-01-25",
+    "createdAtSource": "provided",
+    "answerCount": 1080,
+    "followerCount": 14070,
+    "viewCount": 5562062,
+    "questionLikeCount": 53,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/39813913",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 1080,
+      "followerCount": 14100,
+      "viewCount": 5560000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 883
+    },
+    "fetchedAt": "2026-12-03T05:47:07.162Z",
+    "answersByYear": {
+      "2016": 110,
+      "2017": 21,
+      "2018": 9,
+      "2019": 13,
+      "2020": 6,
+      "2021": 6,
+      "2022": 10,
+      "2023": 5,
+      "2024": 7,
+      "2025": 3,
+      "2026": 7
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2480,
+    "sameQuestionDatedAnchors": 24,
+    "topVoted": [
+      {
+        "id": "84320997",
+        "createdAt": 1454289144,
+        "voteup": 8517
+      },
+      {
+        "id": "83671724",
+        "createdAt": 1453912028,
+        "voteup": 7573
+      },
+      {
+        "id": "122118424",
+        "createdAt": 1473948471,
+        "voteup": 5157
+      },
+      {
+        "id": "691661375",
+        "createdAt": 1558519644,
+        "voteup": 2460
+      },
+      {
+        "id": "219847635",
+        "createdAt": 1503574704,
+        "voteup": 1645
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 197,
+      "enumeratedAnswers": 197,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 24,
+      "estimatedDates": 173,
+      "unplaced": 0,
+      "sum": 197,
+      "answerCountDelta": 883,
+      "withVoteup": 24,
+      "withExactDateAndVoteup": 24
+    }
+  },
+  {
+    "id": "41328565",
+    "title": "上了年纪的大多数程序员都转行了吗？",
+    "url": "https://www.zhihu.com/question/41328565",
+    "category": "tech",
+    "createdAt": "2016-03-13",
+    "createdAtSource": "provided",
+    "answerCount": 198,
+    "followerCount": 4129,
+    "viewCount": 1228777,
+    "questionLikeCount": 25,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/41328565",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 198,
+      "followerCount": null,
+      "viewCount": 1230000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 1
+    },
+    "fetchedAt": "2026-12-03T05:47:20.846Z",
+    "answersByYear": {
+      "2016": 108,
+      "2017": 13,
+      "2018": 5,
+      "2019": 15,
+      "2020": 3,
+      "2021": 13,
+      "2022": 16,
+      "2023": 8,
+      "2024": 4,
+      "2025": 6,
+      "2026": 6
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2472,
+    "sameQuestionDatedAnchors": 17,
+    "topVoted": [
+      {
+        "id": "92128990",
+        "createdAt": 1458793093,
+        "voteup": 1497
+      },
+      {
+        "id": "91955068",
+        "createdAt": 1458694680,
+        "voteup": 1137
+      },
+      {
+        "id": "92020387",
+        "createdAt": 1458721833,
+        "voteup": 857
+      },
+      {
+        "id": "92609810",
+        "createdAt": 1459128936,
+        "voteup": 201
+      },
+      {
+        "id": "195661342",
+        "createdAt": 1499565567,
+        "voteup": 162
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 198,
+      "enumeratedAnswers": 198,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 17,
+      "estimatedDates": 180,
+      "unplaced": 1,
+      "sum": 197,
+      "answerCountDelta": 1,
+      "withVoteup": 17,
+      "withExactDateAndVoteup": 17
+    }
+  },
+  {
+    "id": "20448124",
+    "title": "为什么中国的程序员总被称为「码农」？",
+    "url": "https://www.zhihu.com/question/20448124",
+    "category": "tech",
+    "createdAt": "2012-08-28",
+    "createdAtSource": "provided",
+    "answerCount": 128,
+    "followerCount": 1647,
+    "viewCount": 704564,
+    "questionLikeCount": 6,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/20448124",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 128,
+      "followerCount": null,
+      "viewCount": 700000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 0
+    },
+    "fetchedAt": "2026-12-03T05:47:35.795Z",
+    "answersByYear": {
+      "2012": 27,
+      "2013": 30,
+      "2014": 18,
+      "2015": 8,
+      "2016": 5,
+      "2017": 12,
+      "2018": 3,
+      "2019": 7,
+      "2020": 2,
+      "2021": 8,
+      "2022": 3,
+      "2023": 2,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2446,
+    "sameQuestionDatedAnchors": 16,
+    "topVoted": [
+      {
+        "id": "15298521",
+        "createdAt": 1348595533,
+        "voteup": 767
+      },
+      {
+        "id": "15298522",
+        "createdAt": 1348595565,
+        "voteup": 580
+      },
+      {
+        "id": "24321956",
+        "createdAt": 1397112660,
+        "voteup": 178
+      },
+      {
+        "id": "15364219",
+        "createdAt": 1349769441,
+        "voteup": 42
+      },
+      {
+        "id": "24432778",
+        "createdAt": 1397359400,
+        "voteup": 32
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 129,
+      "enumeratedAnswers": 129,
+      "successfulPages": 3,
+      "paginationComplete": true,
+      "exactDates": 16,
+      "estimatedDates": 112,
+      "unplaced": 1,
+      "sum": 128,
+      "answerCountDelta": 0,
+      "withVoteup": 16,
+      "withExactDateAndVoteup": 16
+    }
+  },
+  {
+    "id": "20267751",
+    "title": "国内的程序员（软件工程师）这一职业，是吃青春饭的吗？",
+    "url": "https://www.zhihu.com/question/20267751",
+    "category": "tech",
+    "createdAt": "2012-05-30",
+    "createdAtSource": "provided",
+    "answerCount": 112,
+    "followerCount": 2097,
+    "viewCount": 953521,
+    "questionLikeCount": 6,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/20267751",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 112,
+      "followerCount": null,
+      "viewCount": 950000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 12
+    },
+    "fetchedAt": "2026-12-03T05:47:49.967Z",
+    "answersByYear": {
+      "2012": 19,
+      "2013": 3,
+      "2014": 8,
+      "2015": 5,
+      "2016": 6,
+      "2017": 29,
+      "2018": 9,
+      "2019": 2,
+      "2020": 4,
+      "2021": 4,
+      "2022": 5,
+      "2023": 6
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 109,
+    "sameQuestionDatedAnchors": 23,
+    "topVoted": [
+      {
+        "id": "15237399",
+        "createdAt": 1347550048,
+        "voteup": 542
+      },
+      {
+        "id": "264443332",
+        "createdAt": 1511429617,
+        "voteup": 415
+      },
+      {
+        "id": "15459025",
+        "createdAt": 1351095395,
+        "voteup": 281
+      },
+      {
+        "id": "15227292",
+        "createdAt": 1347417420,
+        "voteup": 194
+      },
+      {
+        "id": "15222871",
+        "createdAt": 1347338760,
+        "voteup": 184
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 100,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 23,
+      "estimatedDates": 77,
+      "unplaced": 0,
+      "sum": 100,
+      "answerCountDelta": 12,
+      "withVoteup": 23,
+      "withExactDateAndVoteup": 23
+    }
+  },
+  {
+    "id": "266720591",
+    "title": "自学计算机该先从什么开始？入门推荐学什么语言？",
+    "url": "https://www.zhihu.com/question/266720591",
+    "category": "education",
+    "createdAt": "2018-02-05",
+    "createdAtSource": "provided",
+    "answerCount": 333,
+    "followerCount": 1738,
+    "viewCount": 1394147,
+    "questionLikeCount": 148,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/266720591",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 333,
+      "followerCount": 1738,
+      "viewCount": 1390000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 233
+    },
+    "fetchedAt": "2026-12-03T05:47:57.246Z",
+    "answersByYear": {
+      "2018": 2,
+      "2021": 47,
+      "2022": 32,
+      "2023": 5,
+      "2024": 6,
+      "2025": 7,
+      "2026": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2441,
+    "sameQuestionDatedAnchors": 13,
+    "topVoted": [
+      {
+        "id": "2109654426",
+        "createdAt": 1631086812,
+        "voteup": 1199
+      },
+      {
+        "id": "2147626065",
+        "createdAt": 1632965930,
+        "voteup": 301
+      },
+      {
+        "id": "2502581353",
+        "createdAt": 1653553670,
+        "voteup": 238
+      },
+      {
+        "id": "121174342408",
+        "createdAt": 1741608519,
+        "voteup": 146
+      },
+      {
+        "id": "2539250289",
+        "createdAt": 1655859600,
+        "voteup": 62
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 100,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 13,
+      "estimatedDates": 87,
+      "unplaced": 0,
+      "sum": 100,
+      "answerCountDelta": 233,
+      "withVoteup": 13,
+      "withExactDateAndVoteup": 13
+    }
+  },
+  {
+    "id": "27368268",
+    "title": "计算机专业大学生应该在大学四年踏实学哪些东西？",
+    "url": "https://www.zhihu.com/question/27368268",
+    "category": "education",
+    "createdAt": "2015-01-02",
+    "createdAtSource": "provided",
+    "answerCount": 277,
+    "followerCount": 12439,
+    "viewCount": 2879372,
+    "questionLikeCount": 944,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/27368268",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 277,
+      "followerCount": null,
+      "viewCount": 2880000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 97
+    },
+    "fetchedAt": "2026-12-03T05:48:12.391Z",
+    "answersByYear": {
+      "2015": 12,
+      "2016": 5,
+      "2017": 3,
+      "2018": 1,
+      "2019": 9,
+      "2020": 67,
+      "2021": 26,
+      "2022": 32,
+      "2023": 9,
+      "2024": 2,
+      "2025": 8,
+      "2026": 6
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2513,
+    "sameQuestionDatedAnchors": 17,
+    "topVoted": [
+      {
+        "id": "880495118",
+        "createdAt": 1572782400,
+        "voteup": 8904
+      },
+      {
+        "id": "1593025861",
+        "createdAt": 1606219682,
+        "voteup": 5111
+      },
+      {
+        "id": "1377185505",
+        "createdAt": 1596295174,
+        "voteup": 4201
+      },
+      {
+        "id": "1011496213",
+        "createdAt": 1581471729,
+        "voteup": 2122
+      },
+      {
+        "id": "56872102149",
+        "createdAt": 1734355799,
+        "voteup": 1190
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 201,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 17,
+      "estimatedDates": 163,
+      "unplaced": 21,
+      "sum": 180,
+      "answerCountDelta": 97,
+      "withVoteup": 17,
+      "withExactDateAndVoteup": 17
+    }
+  },
+  {
+    "id": "29815293",
+    "title": "复读生是否对应届生不公平，是否该对复读生采取限制措施？",
+    "url": "https://www.zhihu.com/question/29815293",
+    "category": "education",
+    "createdAt": "2015-04-23",
+    "createdAtSource": "provided",
+    "answerCount": 3339,
+    "followerCount": 5012,
+    "viewCount": 5681046,
+    "questionLikeCount": 386,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/29815293",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 3339,
+      "followerCount": 5012,
+      "viewCount": 5680000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 3235
+    },
+    "fetchedAt": "2026-12-03T05:48:20.467Z",
+    "answersByYear": {
+      "2015": 1,
+      "2018": 13,
+      "2019": 4,
+      "2020": 76,
+      "2021": 5,
+      "2022": 1,
+      "2024": 2,
+      "2025": 2
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 85,
+    "sameQuestionDatedAnchors": 14,
+    "topVoted": [
+      {
+        "id": "1024342958",
+        "createdAt": 1582076040,
+        "voteup": 6047
+      },
+      {
+        "id": "1014031819",
+        "createdAt": 1581578584,
+        "voteup": 5250
+      },
+      {
+        "id": "1125729942",
+        "createdAt": 1585909020,
+        "voteup": 1736
+      },
+      {
+        "id": "1130295980",
+        "createdAt": 1586070660,
+        "voteup": 934
+      },
+      {
+        "id": "1132163972",
+        "createdAt": 1586146200,
+        "voteup": 897
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 104,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 14,
+      "estimatedDates": 90,
+      "unplaced": 0,
+      "sum": 104,
+      "answerCountDelta": 3235,
+      "withVoteup": 13,
+      "withExactDateAndVoteup": 13
+    }
+  },
+  {
+    "id": "31645327",
+    "title": "读博士有多苦？",
+    "url": "https://www.zhihu.com/question/31645327",
+    "category": "education",
+    "createdAt": "2015-06-26",
+    "createdAtSource": "provided",
+    "answerCount": 479,
+    "followerCount": 8237,
+    "viewCount": 4326579,
+    "questionLikeCount": 51,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/31645327",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 479,
+      "followerCount": 8237,
+      "viewCount": 4330000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 380
+    },
+    "fetchedAt": "2026-12-03T05:48:32.180Z",
+    "answersByYear": {
+      "2015": 1,
+      "2017": 49,
+      "2018": 16,
+      "2019": 11,
+      "2020": 7,
+      "2021": 2,
+      "2022": 3,
+      "2023": 7,
+      "2024": 2,
+      "2025": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2407,
+    "sameQuestionDatedAnchors": 15,
+    "topVoted": [
+      {
+        "id": "192638959",
+        "createdAt": 1499013254,
+        "voteup": 4593
+      },
+      {
+        "id": "192929901",
+        "createdAt": 1499070600,
+        "voteup": 3218
+      },
+      {
+        "id": "488988423",
+        "createdAt": 1536570615,
+        "voteup": 2824
+      },
+      {
+        "id": "191324778",
+        "createdAt": 1498780380,
+        "voteup": 1254
+      },
+      {
+        "id": "490814418",
+        "createdAt": 1536823988,
+        "voteup": 910
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 99,
+      "enumeratedAnswers": 99,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 15,
+      "estimatedDates": 84,
+      "unplaced": 0,
+      "sum": 99,
+      "answerCountDelta": 380,
+      "withVoteup": 15,
+      "withExactDateAndVoteup": 15
+    }
+  },
+  {
+    "id": "20887105",
+    "title": "中国的房价为什么这么高？",
+    "url": "https://www.zhihu.com/question/20887105",
+    "category": "housing",
+    "priority": 1,
+    "createdAt": "2013-03-26",
+    "createdAtSource": "provided",
+    "answerCount": 630,
+    "followerCount": 6298,
+    "viewCount": 3392921,
+    "questionLikeCount": 77,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/20887105",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 629,
+      "followerCount": 6297,
+      "viewCount": 3390000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 374
+    },
+    "fetchedAt": "2026-12-03T05:46:03.030Z",
+    "answersByYear": {
+      "2013": 7,
+      "2014": 13,
+      "2015": 6,
+      "2016": 21,
+      "2017": 22,
+      "2018": 12,
+      "2019": 106,
+      "2020": 18,
+      "2021": 8,
+      "2022": 8,
+      "2023": 1,
+      "2024": 1,
+      "2026": 32
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2509,
+    "sameQuestionDatedAnchors": 40,
+    "topVoted": [
+      {
+        "id": "676369577",
+        "createdAt": 1557289717,
+        "voteup": 986
+      },
+      {
+        "id": "123043714",
+        "createdAt": 1474461260,
+        "voteup": 891
+      },
+      {
+        "id": "19539909",
+        "createdAt": 1382361060,
+        "voteup": 848
+      },
+      {
+        "id": "623579051",
+        "createdAt": 1552651320,
+        "voteup": 491
+      },
+      {
+        "id": "1010316451",
+        "createdAt": 1581409200,
+        "voteup": 439
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 255,
+      "enumeratedAnswers": 246,
+      "successfulPages": 5,
+      "paginationComplete": false,
+      "exactDates": 40,
+      "estimatedDates": 215,
+      "unplaced": 0,
+      "sum": 255,
+      "answerCountDelta": 375,
+      "withVoteup": 40,
+      "withExactDateAndVoteup": 40
+    }
+  },
+  {
+    "id": "650822684",
+    "title": "房价一直在降，现在该不该买房？",
+    "url": "https://www.zhihu.com/question/650822684",
+    "category": "housing",
+    "priority": 2,
+    "createdAt": "2024-03-30",
+    "createdAtSource": "provided",
+    "answerCount": 3066,
+    "followerCount": 6677,
+    "viewCount": 19070495,
+    "questionLikeCount": 73,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/650822684",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 3067,
+      "followerCount": null,
+      "viewCount": 19070000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 2811
+    },
+    "fetchedAt": "2026-12-03T05:46:06.479Z",
+    "answersByYear": {
+      "2024": 186,
+      "2025": 54,
+      "2026": 16
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2522,
+    "sameQuestionDatedAnchors": 30,
+    "topVoted": [
+      {
+        "id": "1989951375099044293",
+        "createdAt": 1767221379,
+        "voteup": 4850
+      },
+      {
+        "id": "3500451412",
+        "createdAt": 1715849935,
+        "voteup": 3763
+      },
+      {
+        "id": "3451572452",
+        "createdAt": 1712020172,
+        "voteup": 2991
+      },
+      {
+        "id": "1906738090875294479",
+        "createdAt": 1747381786,
+        "voteup": 2853
+      },
+      {
+        "id": "3528725365",
+        "createdAt": 1718236961,
+        "voteup": 2481
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 256,
+      "enumeratedAnswers": 250,
+      "successfulPages": 5,
+      "paginationComplete": false,
+      "exactDates": 30,
+      "estimatedDates": 226,
+      "unplaced": 0,
+      "sum": 256,
+      "answerCountDelta": 2810,
+      "withVoteup": 30,
+      "withExactDateAndVoteup": 30
+    }
+  },
+  {
+    "id": "22614212",
+    "title": "为什么很多年轻人都愿意到京沪穗深打拼？",
+    "url": "https://www.zhihu.com/question/22614212",
+    "category": "housing",
+    "createdAt": "2014-01-27",
+    "createdAtSource": "provided",
+    "answerCount": 5041,
+    "followerCount": 104903,
+    "viewCount": 18824608,
+    "questionLikeCount": 52,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/22614212",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 5041,
+      "followerCount": 105000,
+      "viewCount": 18820000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 4937
+    },
+    "fetchedAt": "2026-12-03T05:48:40.717Z",
+    "answersByYear": {
+      "2014": 50,
+      "2015": 10,
+      "2016": 9,
+      "2017": 19,
+      "2018": 11,
+      "2019": 3,
+      "2023": 1,
+      "2024": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 85,
+    "sameQuestionDatedAnchors": 20,
+    "topVoted": [
+      {
+        "id": "41357789",
+        "createdAt": 1425712156,
+        "voteup": 7887
+      },
+      {
+        "id": "27612216",
+        "createdAt": 1404560940,
+        "voteup": 7344
+      },
+      {
+        "id": "284837638",
+        "createdAt": 1514458303,
+        "voteup": 5810
+      },
+      {
+        "id": "150722048",
+        "createdAt": 1489068963,
+        "voteup": 2560
+      },
+      {
+        "id": "187320915",
+        "createdAt": 1498094115,
+        "voteup": 1846
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 104,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 20,
+      "estimatedDates": 84,
+      "unplaced": 0,
+      "sum": 104,
+      "answerCountDelta": 4937,
+      "withVoteup": 17,
+      "withExactDateAndVoteup": 17
+    }
+  },
+  {
+    "id": "50587609",
+    "title": "国内为什么开始盛行 996 工作制？",
+    "url": "https://www.zhihu.com/question/50587609",
+    "category": "work",
+    "createdAt": "2016-09-12",
+    "createdAtSource": "provided",
+    "answerCount": 117,
+    "followerCount": 337,
+    "viewCount": 454563,
+    "questionLikeCount": 14,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/50587609",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 117,
+      "followerCount": null,
+      "viewCount": 450000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 66
+    },
+    "fetchedAt": "2026-12-03T05:48:45.640Z",
+    "answersByYear": {
+      "2016": 1,
+      "2019": 40,
+      "2020": 7,
+      "2022": 1,
+      "2024": 1,
+      "2025": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2378,
+    "sameQuestionDatedAnchors": 8,
+    "topVoted": [
+      {
+        "id": "650135239",
+        "createdAt": 1555150620,
+        "voteup": 181
+      },
+      {
+        "id": "650576773",
+        "createdAt": 1555198842,
+        "voteup": 181
+      },
+      {
+        "id": "586847686",
+        "createdAt": 1548952800,
+        "voteup": 105
+      },
+      {
+        "id": "634869601",
+        "createdAt": 1553761200,
+        "voteup": 61
+      },
+      {
+        "id": "650708546",
+        "createdAt": 1555209840,
+        "voteup": 9
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 51,
+      "enumeratedAnswers": 50,
+      "successfulPages": 1,
+      "paginationComplete": false,
+      "exactDates": 8,
+      "estimatedDates": 43,
+      "unplaced": 0,
+      "sum": 51,
+      "answerCountDelta": 66,
+      "withVoteup": 8,
+      "withExactDateAndVoteup": 8
+    }
+  },
+  {
+    "id": "21104354",
+    "title": "体制内 3000，体制外 15000，你怎么选？",
+    "url": "https://www.zhihu.com/question/21104354",
+    "category": "work",
+    "createdAt": "2013-05-24",
+    "createdAtSource": "provided",
+    "answerCount": 1545,
+    "followerCount": 7995,
+    "viewCount": 10260851,
+    "questionLikeCount": 97,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/21104354",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 1545,
+      "followerCount": 7995,
+      "viewCount": 10260000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 1342
+    },
+    "fetchedAt": "2026-12-03T05:48:55.192Z",
+    "answersByYear": {
+      "2013": 1,
+      "2014": 4,
+      "2015": 1,
+      "2016": 2,
+      "2017": 2,
+      "2018": 104,
+      "2019": 51,
+      "2020": 13,
+      "2021": 4,
+      "2022": 10,
+      "2023": 4,
+      "2024": 6,
+      "2025": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2479,
+    "sameQuestionDatedAnchors": 20,
+    "topVoted": [
+      {
+        "id": "458865263",
+        "createdAt": 1533207823,
+        "voteup": 3861
+      },
+      {
+        "id": "461409946",
+        "createdAt": 1533477724,
+        "voteup": 3082
+      },
+      {
+        "id": "190447203",
+        "createdAt": 1498626091,
+        "voteup": 1427
+      },
+      {
+        "id": "472878661",
+        "createdAt": 1534675401,
+        "voteup": 737
+      },
+      {
+        "id": "760386766",
+        "createdAt": 1563946112,
+        "voteup": 735
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 203,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 20,
+      "estimatedDates": 183,
+      "unplaced": 0,
+      "sum": 203,
+      "answerCountDelta": 1342,
+      "withVoteup": 20,
+      "withExactDateAndVoteup": 20
+    }
+  },
+  {
+    "id": "39997502",
+    "title": "为什么很多人辛劳一生，仍然生活在社会底层？",
+    "url": "https://www.zhihu.com/question/39997502",
+    "category": "work",
+    "createdAt": "2016-01-30",
+    "createdAtSource": "provided",
+    "answerCount": 9732,
+    "followerCount": 100920,
+    "viewCount": 26604828,
+    "questionLikeCount": null,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/39997502",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 9732,
+      "followerCount": 101000,
+      "viewCount": 26600000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 9528
+    },
+    "fetchedAt": "2026-12-03T03:30:41.586Z",
+    "answersByYear": {
+      "2016": 64,
+      "2017": 19,
+      "2018": 17,
+      "2019": 5,
+      "2020": 9,
+      "2021": 25,
+      "2022": 15,
+      "2023": 10,
+      "2024": 12,
+      "2025": 19,
+      "2026": 9
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2528,
+    "sameQuestionDatedAnchors": 18,
+    "topVoted": [
+      {
+        "id": "1726165545",
+        "createdAt": 1613048246,
+        "voteup": 34966
+      },
+      {
+        "id": "147741828",
+        "createdAt": 1487685332,
+        "voteup": 9177
+      },
+      {
+        "id": "3601407823",
+        "createdAt": 1724215980,
+        "voteup": 6808
+      },
+      {
+        "id": "354373495",
+        "createdAt": 1522399289,
+        "voteup": 5143
+      },
+      {
+        "id": "1981759237706228115",
+        "createdAt": 1765268220,
+        "voteup": 3785
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 208,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 18,
+      "estimatedDates": 186,
+      "unplaced": 4,
+      "sum": 204,
+      "answerCountDelta": 9528,
+      "withVoteup": 16,
+      "withExactDateAndVoteup": 16
+    }
+  },
+  {
+    "id": "24114362",
+    "title": "年收入一万元上下的人都是怎么过日子的？",
+    "url": "https://www.zhihu.com/question/24114362",
+    "category": "work",
+    "createdAt": "2014-06-11",
+    "createdAtSource": "provided",
+    "answerCount": 269,
+    "followerCount": 4706,
+    "viewCount": 461591,
+    "questionLikeCount": 8,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/24114362",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 269,
+      "followerCount": null,
+      "viewCount": 460000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 169
+    },
+    "fetchedAt": "2026-12-03T03:30:47.793Z",
+    "answersByYear": {
+      "2014": 84,
+      "2015": 4,
+      "2016": 7,
+      "2017": 2,
+      "2018": 1,
+      "2021": 1,
+      "2022": 1
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 37,
+    "sameQuestionDatedAnchors": 10,
+    "topVoted": [
+      {
+        "id": "26720699",
+        "createdAt": 1402501260,
+        "voteup": 1195
+      },
+      {
+        "id": "26747000",
+        "createdAt": 1402561800,
+        "voteup": 449
+      },
+      {
+        "id": "26847630",
+        "createdAt": 1402807920,
+        "voteup": 203
+      },
+      {
+        "id": "26906151",
+        "createdAt": 1402928040,
+        "voteup": 196
+      },
+      {
+        "id": "110007542",
+        "createdAt": 1467955662,
+        "voteup": 8
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 100,
+      "enumeratedAnswers": 99,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 10,
+      "estimatedDates": 90,
+      "unplaced": 0,
+      "sum": 100,
+      "answerCountDelta": 169,
+      "withVoteup": 10,
+      "withExactDateAndVoteup": 10
+    }
+  },
+  {
+    "id": "309174181",
+    "title": "家里很穷是一种怎样的体验？",
+    "url": "https://www.zhihu.com/question/309174181",
+    "category": "work",
+    "createdAt": "2019-01-15",
+    "createdAtSource": "provided",
+    "answerCount": 150,
+    "followerCount": 329,
+    "viewCount": 597436,
+    "questionLikeCount": null,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/309174181",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 150,
+      "followerCount": null,
+      "viewCount": 600000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 50
+    },
+    "fetchedAt": "2026-12-03T03:30:55.070Z",
+    "answersByYear": {
+      "2019": 19,
+      "2020": 5,
+      "2021": 3,
+      "2022": 17,
+      "2023": 19,
+      "2025": 28,
+      "2026": 9
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2424,
+    "sameQuestionDatedAnchors": 8,
+    "topVoted": [
+      {
+        "id": "1953109875417670914",
+        "createdAt": 1758437681,
+        "voteup": 263
+      },
+      {
+        "id": "2911635536",
+        "createdAt": 1677388899,
+        "voteup": 110
+      },
+      {
+        "id": "744322099",
+        "createdAt": 1562766720,
+        "voteup": 90
+      },
+      {
+        "id": "2182518072",
+        "createdAt": 1634840085,
+        "voteup": 82
+      },
+      {
+        "id": "1954647353278596124",
+        "createdAt": 1758804240,
+        "voteup": 69
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 100,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 8,
+      "estimatedDates": 92,
+      "unplaced": 0,
+      "sum": 100,
+      "answerCountDelta": 50,
+      "withVoteup": 8,
+      "withExactDateAndVoteup": 8
+    }
+  },
+  {
+    "id": "21809313",
+    "title": "年收入 100 万在目前中国属于什么水平？",
+    "url": "https://www.zhihu.com/question/21809313",
+    "category": "work",
+    "createdAt": "2013-10-14",
+    "createdAtSource": "provided",
+    "answerCount": 1112,
+    "followerCount": 19344,
+    "viewCount": 9329489,
+    "questionLikeCount": 113,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/21809313",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 1112,
+      "followerCount": 19300,
+      "viewCount": 9330000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 910
+    },
+    "fetchedAt": "2026-12-03T03:31:06.687Z",
+    "answersByYear": {
+      "2015": 28,
+      "2016": 42,
+      "2017": 38,
+      "2018": 10,
+      "2019": 16,
+      "2020": 8,
+      "2021": 6,
+      "2022": 35,
+      "2023": 5,
+      "2024": 6,
+      "2025": 5,
+      "2026": 3
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2487,
+    "sameQuestionDatedAnchors": 17,
+    "topVoted": [
+      {
+        "id": "119195797",
+        "createdAt": 1472284694,
+        "voteup": 11053
+      },
+      {
+        "id": "62418816",
+        "createdAt": 1441457520,
+        "voteup": 3080
+      },
+      {
+        "id": "145781481",
+        "createdAt": 1486804905,
+        "voteup": 2832
+      },
+      {
+        "id": "82808663",
+        "createdAt": 1453444680,
+        "voteup": 1546
+      },
+      {
+        "id": "62272607",
+        "createdAt": 1441369140,
+        "voteup": 480
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 203,
+      "enumeratedAnswers": 199,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 17,
+      "estimatedDates": 185,
+      "unplaced": 1,
+      "sum": 202,
+      "answerCountDelta": 910,
+      "withVoteup": 17,
+      "withExactDateAndVoteup": 17
+    }
+  },
+  {
+    "id": "318826444",
+    "title": "为什么现在越来越多的年轻人不想结婚？",
+    "url": "https://www.zhihu.com/question/318826444",
+    "category": "family",
+    "priority": 2,
+    "createdAt": "2019-04-04",
+    "createdAtSource": "provided",
+    "answerCount": 939,
+    "followerCount": 2421,
+    "viewCount": 5908951,
+    "questionLikeCount": 48,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/318826444",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 939,
+      "followerCount": 2421,
+      "viewCount": 5910000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 734
+    },
+    "fetchedAt": "2026-12-03T05:46:13.839Z",
+    "answersByYear": {
+      "2019": 4,
+      "2021": 1,
+      "2022": 13,
+      "2023": 22,
+      "2024": 99,
+      "2025": 55,
+      "2026": 11
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2520,
+    "sameQuestionDatedAnchors": 24,
+    "topVoted": [
+      {
+        "id": "3391813176",
+        "createdAt": 1707453420,
+        "voteup": 2401
+      },
+      {
+        "id": "1823963749",
+        "createdAt": 1617860227,
+        "voteup": 2374
+      },
+      {
+        "id": "69599806350",
+        "createdAt": 1735785414,
+        "voteup": 1714
+      },
+      {
+        "id": "3386465148",
+        "createdAt": 1707004941,
+        "voteup": 1642
+      },
+      {
+        "id": "3273361888",
+        "createdAt": 1698853984,
+        "voteup": 1349
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 205,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 24,
+      "estimatedDates": 181,
+      "unplaced": 0,
+      "sum": 205,
+      "answerCountDelta": 734,
+      "withVoteup": 24,
+      "withExactDateAndVoteup": 24
+    }
+  },
+  {
+    "id": "53584697",
+    "title": "该不该问男方要 100 万彩礼？",
+    "url": "https://www.zhihu.com/question/53584697",
+    "category": "family",
+    "priority": 1,
+    "createdAt": "2016-12-13",
+    "createdAtSource": "provided",
+    "answerCount": 2300,
+    "followerCount": 7531,
+    "viewCount": 7145371,
+    "questionLikeCount": 148,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/53584697",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 2300,
+      "followerCount": 7531,
+      "viewCount": 7140000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 2095
+    },
+    "fetchedAt": "2026-12-03T05:46:21.912Z",
+    "answersByYear": {
+      "2016": 144,
+      "2017": 14,
+      "2018": 7,
+      "2019": 4,
+      "2021": 13,
+      "2022": 5,
+      "2023": 4,
+      "2025": 1,
+      "2026": 13
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2397,
+    "sameQuestionDatedAnchors": 39,
+    "topVoted": [
+      {
+        "id": "135738105",
+        "createdAt": 1481656175,
+        "voteup": 26983
+      },
+      {
+        "id": "135750310",
+        "createdAt": 1481677654,
+        "voteup": 8432
+      },
+      {
+        "id": "135742884",
+        "createdAt": 1481671277,
+        "voteup": 5681
+      },
+      {
+        "id": "2031695863",
+        "createdAt": 1627748445,
+        "voteup": 3729
+      },
+      {
+        "id": "135907424",
+        "createdAt": 1481757720,
+        "voteup": 2932
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 206,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 39,
+      "estimatedDates": 166,
+      "unplaced": 1,
+      "sum": 205,
+      "answerCountDelta": 2095,
+      "withVoteup": 39,
+      "withExactDateAndVoteup": 39
+    }
+  },
+  {
+    "id": "20799658",
+    "title": "为什么有「剩女问题」？为什么许多优秀的中国女性，还找不到对象？",
+    "url": "https://www.zhihu.com/question/20799658",
+    "category": "family",
+    "createdAt": "2013-02-24",
+    "createdAtSource": "provided",
+    "answerCount": 1810,
+    "followerCount": 18904,
+    "viewCount": 6619057,
+    "questionLikeCount": 30,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/20799658",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 1810,
+      "followerCount": 18900,
+      "viewCount": 6620000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 1610
+    },
+    "fetchedAt": "2026-12-03T03:31:20.820Z",
+    "answersByYear": {
+      "2013": 50,
+      "2014": 38,
+      "2015": 25,
+      "2016": 10,
+      "2017": 29,
+      "2018": 31,
+      "2019": 3,
+      "2020": 1,
+      "2021": 2,
+      "2022": 3,
+      "2023": 2,
+      "2024": 3,
+      "2025": 3
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 137,
+    "sameQuestionDatedAnchors": 16,
+    "topVoted": [
+      {
+        "id": "388524160",
+        "createdAt": 1525972103,
+        "voteup": 8332
+      },
+      {
+        "id": "37944469",
+        "createdAt": 1422046498,
+        "voteup": 7371
+      },
+      {
+        "id": "28262454",
+        "createdAt": 1406023200,
+        "voteup": 4616
+      },
+      {
+        "id": "22341982",
+        "createdAt": 1392038664,
+        "voteup": 3634
+      },
+      {
+        "id": "16228327",
+        "createdAt": 1361794461,
+        "voteup": 3203
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 202,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 16,
+      "estimatedDates": 184,
+      "unplaced": 2,
+      "sum": 200,
+      "answerCountDelta": 1610,
+      "withVoteup": 16,
+      "withExactDateAndVoteup": 16
+    }
+  },
+  {
+    "id": "28247984",
+    "title": "你是什么时候感觉到「中国强大了」？",
+    "url": "https://www.zhihu.com/question/28247984",
+    "category": "memory",
+    "createdAt": "2015-02-18",
+    "createdAtSource": "provided",
+    "answerCount": 12542,
+    "followerCount": 89798,
+    "viewCount": 334123099,
+    "questionLikeCount": null,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/28247984",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03"
+    },
+    "providedMetadata": {
+      "answerCount": 12543,
+      "followerCount": 89800,
+      "viewCount": 334000000,
+      "scope": "project_catalog_unverified",
+      "answerCountMinusObservedYearSum": 12429
+    },
+    "fetchedAt": "2026-12-03T03:31:29.548Z",
+    "answersByYear": {
+      "2016": 8,
+      "2017": 46,
+      "2018": 16,
+      "2019": 11,
+      "2020": 1,
+      "2022": 6,
+      "2023": 13,
+      "2024": 3,
+      "2025": 4,
+      "2026": 6
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 102,
+    "sameQuestionDatedAnchors": 24,
+    "topVoted": [
+      {
+        "id": "142233081",
+        "createdAt": 1485062622,
+        "voteup": 35522
+      },
+      {
+        "id": "3387920383",
+        "createdAt": 1707113188,
+        "voteup": 19227
+      },
+      {
+        "id": "3222154552",
+        "createdAt": 1695367276,
+        "voteup": 14531
+      },
+      {
+        "id": "184957032",
+        "createdAt": 1497658903,
+        "voteup": 13202
+      },
+      {
+        "id": "2625285747",
+        "createdAt": 1660404622,
+        "voteup": 9051
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 114,
+      "enumeratedAnswers": 100,
+      "successfulPages": 2,
+      "paginationComplete": false,
+      "exactDates": 24,
+      "estimatedDates": 90,
+      "unplaced": 0,
+      "sum": 114,
+      "answerCountDelta": 12428,
+      "withVoteup": 24,
+      "withExactDateAndVoteup": 24
+    }
+  },
+  {
+    "id": "570189639",
+    "title": "如何评价 OpenAI 的超级对话模型 ChatGPT？",
+    "url": "https://www.zhihu.com/question/570189639",
+    "category": "tech",
+    "topicId": "chatgpt",
+    "createdAt": null,
+    "createdAtSource": null,
+    "answerCount": 1556,
+    "followerCount": 10976,
+    "viewCount": 10035322,
+    "questionLikeCount": 282,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/570189639",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03",
+      "questionLog": {
+        "earliestVisibleEventAt": "2022-12-02 19:08:24",
+        "isCreation": false,
+        "url": "https://www.zhihu.com/question/570189639/log"
+      }
+    },
+    "fetchedAt": "2026-12-03T05:46:24.225Z",
+    "answersByYear": {
+      "2022": 166,
+      "2023": 38,
+      "2024": 7,
+      "2025": 5,
+      "2026": 12
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 73,
+    "sameQuestionDatedAnchors": 55,
+    "topVoted": [
+      {
+        "id": "2784897290",
+        "createdAt": 1670003557,
+        "voteup": 3628
+      },
+      {
+        "id": "2787763735",
+        "createdAt": 1670206800,
+        "voteup": 2748
+      },
+      {
+        "id": "2788083617",
+        "createdAt": 1670219673,
+        "voteup": 2005
+      },
+      {
+        "id": "2786783558",
+        "createdAt": 1670138400,
+        "voteup": 1505
+      },
+      {
+        "id": "2788647814",
+        "createdAt": 1670242560,
+        "voteup": 1400
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 228,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 55,
+      "estimatedDates": 173,
+      "unplaced": 0,
+      "sum": 228,
+      "answerCountDelta": 1328,
+      "withVoteup": 55,
+      "withExactDateAndVoteup": 55
+    }
+  },
+  {
+    "id": "19592298",
+    "title": "现在的人真的会逃离「北上广」转投二三线城市工作吗？他们现在过得怎么样？",
+    "url": "https://www.zhihu.com/question/19592298",
+    "category": "housing",
+    "topicId": "leaving-megacities",
+    "createdAt": null,
+    "createdAtSource": null,
+    "answerCount": 601,
+    "followerCount": 9379,
+    "viewCount": 3290795,
+    "questionLikeCount": 16,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/19592298",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03",
+      "questionLog": {
+        "earliestVisibleEventAt": "2011-04-21 21:51:13",
+        "isCreation": false,
+        "url": "https://www.zhihu.com/question/19592298/log"
+      }
+    },
+    "fetchedAt": "2026-12-03T05:49:05.376Z",
+    "answersByYear": {
+      "2011": 8,
+      "2013": 11,
+      "2014": 56,
+      "2015": 10,
+      "2016": 15,
+      "2017": 34,
+      "2018": 26,
+      "2019": 11,
+      "2020": 2,
+      "2023": 39,
+      "2024": 3,
+      "2025": 1,
+      "2026": 2
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 127,
+    "sameQuestionDatedAnchors": 69,
+    "topVoted": [
+      {
+        "id": "17039792",
+        "createdAt": 1368517694,
+        "voteup": 2313
+      },
+      {
+        "id": "152982968",
+        "createdAt": 1490173260,
+        "voteup": 1154
+      },
+      {
+        "id": "2916774706",
+        "createdAt": 1677666704,
+        "voteup": 627
+      },
+      {
+        "id": "154895296",
+        "createdAt": 1491097468,
+        "voteup": 336
+      },
+      {
+        "id": "22065772",
+        "createdAt": 1391138895,
+        "voteup": 240
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 219,
+      "enumeratedAnswers": 200,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 69,
+      "estimatedDates": 149,
+      "unplaced": 1,
+      "sum": 218,
+      "answerCountDelta": 383,
+      "withVoteup": 69,
+      "withExactDateAndVoteup": 69
+    }
+  },
+  {
+    "id": "390115434",
+    "title": "怎样通俗易懂地解释内卷是什么意思？",
+    "url": "https://www.zhihu.com/question/390115434",
+    "category": "work",
+    "topicId": "involution",
+    "createdAt": "2020-04-23",
+    "createdAtSource": "public_question_log",
+    "answerCount": 2192,
+    "followerCount": 13062,
+    "viewCount": 13038680,
+    "questionLikeCount": null,
+    "metadataSource": {
+      "answerCount": "public_question_page",
+      "publicPage": "https://www.zhihu.com/question/390115434",
+      "indexRecency": null,
+      "publicPageObservedDate": "2026-12-03",
+      "questionLog": {
+        "earliestVisibleEventAt": "2020-04-23 21:38:06",
+        "isCreation": true,
+        "url": "https://www.zhihu.com/question/390115434/log"
+      }
+    },
+    "fetchedAt": "2026-12-03T05:46:41.398Z",
+    "answersByYear": {
+      "2020": 142,
+      "2021": 29,
+      "2022": 15,
+      "2023": 11,
+      "2024": 16,
+      "2025": 15,
+      "2026": 13
+    },
+    "yearSource": "estimated",
+    "yearCountScope": "observed",
+    "anchorCount": 2449,
+    "sameQuestionDatedAnchors": 79,
+    "topVoted": [
+      {
+        "id": "1348334034",
+        "createdAt": 1595161862,
+        "voteup": 5609
+      },
+      {
+        "id": "1346448252",
+        "createdAt": 1595073216,
+        "voteup": 5065
+      },
+      {
+        "id": "1339912264",
+        "createdAt": 1594795685,
+        "voteup": 4888
+      },
+      {
+        "id": "1339896135",
+        "createdAt": 1594795173,
+        "voteup": 4453
+      },
+      {
+        "id": "1743826835",
+        "createdAt": 1613995062,
+        "voteup": 2434
+      }
+    ],
+    "topVotedScope": "observed_with_votes",
+    "yearAudit": {
+      "observedAnswers": 241,
+      "enumeratedAnswers": 198,
+      "successfulPages": 4,
+      "paginationComplete": false,
+      "exactDates": 79,
+      "estimatedDates": 162,
+      "unplaced": 0,
+      "sum": 241,
+      "answerCountDelta": 1951,
+      "withVoteup": 78,
+      "withExactDateAndVoteup": 78
+    }
+  }
+]
