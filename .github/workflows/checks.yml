@@ -1,0 +1,38 @@
+# PR 自动检查：数据校验、实时生成离线测试、前端构建，以及在手机视口里打开首页和全部话题页。
+# 由队友 jiuxin 编写（原在 variants/jiuxin/），整合时把浏览器检查移到 validation/browser-checks/，并加了实时生成的离线测试。
+name: Automatic checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '11.25.0'
+      - name: Validate topic annotations
+        run: node validation/check-galaxy-topics.mjs
+      - name: Validate additional annotations
+        run: node validation/check-additions.mjs
+      - name: Test live generation offline (no network, no keys)
+        run: node validation/livegen-pipeline-test.mjs
+      - name: Install frontend dependencies
+        run: pnpm --dir demo/web install --frozen-lockfile
+      - name: Type-check and build frontend
+        run: pnpm --dir demo/web build
+      - name: Install browser check dependencies
+        run: pnpm --dir validation/browser-checks install --frozen-lockfile
+      - name: Install Chromium
+        run: pnpm --dir validation/browser-checks exec playwright install --with-deps --only-shell chromium
+      - name: Check homepage and every topic
+        run: pnpm --dir validation/browser-checks check:pages

@@ -1,4 +1,4 @@
-import { DOMAINS } from '../data/galaxy';
+import { DOMAINS, FEATURED_QUESTIONS } from '../data/galaxy';
 import type { PulseRow, Stance, TopicSummary } from '../types';
 
 /**
@@ -11,6 +11,7 @@ export interface SlicePick {
   row: PulseRow;
   domain: string;
   mainStance: Stance;
+  year?: number; // 「代表时刻」里每张卡片各有各的年份；时代切片里都是同一年，不填
 }
 export interface YearSlice {
   year: number;
@@ -49,4 +50,37 @@ export function buildSlices(summaries: TopicSummary[], from: number, to: number)
   const maxTurns = Math.max(1, ...raw.map((r) => r.turns));
   const maxShift = Math.max(0.01, ...raw.map((r) => r.avgShift));
   return raw.map(({ avgShift, ...r }) => ({ ...r, beat: r.present ? 0.75 * (r.turns / maxTurns) + 0.25 * (avgShift / maxShift) : 0 }));
+}
+
+/**
+ * 首页默认状态（还没动时间针）展示的「代表时刻」：从用户选定的代表性问题（FEATURED_QUESTIONS）里挑 5 张卡片。
+ * 「此刻」这一年样本往往很少，撑不起第一印象，所以默认不放当年的切片。
+ * - 每道题取它最有代表性的一年：有金句、有转折点的优先，再看立场变化幅度和当年的回答数；
+ * - 5 张里同一领域最多 2 张，年份尽量不重复；最后按年份从早到晚排，读起来像一条时间线。
+ */
+export function buildFeatured(summaries: TopicSummary[], count = PICKS): SlicePick[] {
+  const best = FEATURED_QUESTIONS.flatMap((questionId) => {
+    const summary = summaries.find((s) => s.questionId === questionId);
+    if (!summary) return [];
+    const rows = (summary.pulse ?? [])
+      .filter((row) => row.quote && row.n >= 15)
+      .map((row) => ({ summary, row, score: (row.turning ? 1 : 0) + 2 * (row.shift ?? 0) + Math.min(1, row.n / 50) }))
+      .sort((a, b) => b.score - a.score);
+    return rows.slice(0, 3); // 每道题留前三个候选年份，方便避开重复的年份
+  }).sort((a, b) => b.score - a.score);
+  const picks: SlicePick[] = [];
+  const used = { topics: new Set<string>(), years: new Set<number>(), domains: new Map<string, number>() };
+  // 第一轮：年份不重复；不够再放宽
+  for (const strict of [true, false]) {
+    for (const { summary, row } of best) {
+      if (picks.length === count) break;
+      const domain = domainOf.get(summary.questionId ?? '') ?? '';
+      if (used.topics.has(summary.id) || (used.domains.get(domain) ?? 0) >= PER_DOMAIN || (strict && used.years.has(row.year))) continue;
+      used.topics.add(summary.id);
+      used.years.add(row.year);
+      used.domains.set(domain, (used.domains.get(domain) ?? 0) + 1);
+      picks.push({ summary, row, domain, mainStance: summary.stances.find((st) => st.key === row.main) ?? summary.stances[0], year: row.year });
+    }
+  }
+  return picks.sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
 }

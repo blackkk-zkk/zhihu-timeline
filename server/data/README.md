@@ -14,7 +14,7 @@
 | `galaxy-topics.json` | 这 23 道题的逐条标注：立场、理由、一句话观点概括，以及转折点、时代词汇、金句、抽查结果。**生成文件，不要手改** | Codex |
 | `ranked-additions.json` | 按每年高赞补充标注的回答，并入对应题的样本（`validation/check-additions.mjs` 校验） | Codex |
 | `ranked-excluded.json` | 补标时看过、但归不了类的回答和原因（不进页面） | Codex |
-| `refresh-samples.json` | 26 道题已采集的全部回答（17,747 条）：年份、时间、赞同数、55 字以内短摘句；`metadata` 是后来逐条核实的准确时间和赞同数（2,050 条） | Codex |
+| `refresh-samples.json` | 26 道题已采集的全部回答（17,823 条）：年份、时间、赞同数、55 字以内短摘句；`metadata` 是后来逐条核实的准确时间和赞同数（2,126 条） | Codex |
 | `vote-observations.json` | 赞同数核实的出处：回答编号、赞同数、观察时间（UTC）、公开链接 | Codex |
 | `galaxy-questions.json` | 26 道题在知乎问题页上的回答数、浏览量、关注数（2026-12-03 核对） | Codex |
 | `term-stoplist.mjs` | 时代词汇的虚词和题面词过滤表 | Claude |

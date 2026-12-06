@@ -328,7 +328,11 @@ export function ReasonStreams({ t, buckets, selected, onPick, onCell }: ChartPro
           const half = rowH / 2 - 6;
           const top = row.shares.map((s, i) => [cx(i), y - Math.max(0.6, half * (s / maxShare))] as [number, number]);
           const bottom = row.shares.map((s, i) => [cx(i), y + Math.max(0.6, half * (s / maxShare))] as [number, number]).reverse();
-          const d = `${smooth(top)} L${bottom[0][0]} ${bottom[0][1]} ${smooth(bottom).slice(1)} Z`;
+          // 只有一个时间段时画不出曲线（两个点才成线）：画成一小段等宽的条
+          const d =
+            top.length < 2
+              ? `M${top[0][0] - 26} ${top[0][1]} L${top[0][0] + 26} ${top[0][1]} L${top[0][0] + 26} ${bottom[0][1]} L${top[0][0] - 26} ${bottom[0][1]} Z`
+              : `${smooth(top)} L${bottom[0][0]} ${bottom[0][1]} ${smooth(bottom).slice(1)} Z`;
           const tr = trend(row.shares);
           return (
             <g

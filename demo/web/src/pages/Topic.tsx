@@ -1,8 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { api } from '../api';
+import { livegen } from '../api/livegen';
 import { FindingViz, ReasonStreams, StanceAlluvial } from '../components/DetailCharts';
 import { TermsScroll } from '../components/TermsScroll';
+import { AnswerSearch } from '../components/AnswerSearch';
+import { StanceYears } from '../components/StanceYears';
 import { EvidenceDrawer } from '../components/EvidenceDrawer';
 import { answersIn, findings } from '../lib/analysis';
 import { EraLegend, EraTimeline, chinaYear, timeOf } from '../components/EraTimeline';
@@ -46,7 +49,7 @@ function startMoment(t: Timeline) {
 
 export default function Topic() {
   const { id = '' } = useParams();
-  const { data: t, error, loading } = useLoad(() => api.getTimeline(id), [id]);
+  const { data: t, error, loading } = useLoad(() => (id.startsWith('live-') ? livegen.timeline(id) : api.getTimeline(id)), [id]);
   const { data: cases } = useLoad(() => api.listTopics(), []);
   const [params, setParams] = useSearchParams();
   // 只切出一个时期时（样本集中在一两年），按时期没法对比，固定按年
@@ -196,7 +199,18 @@ export default function Topic() {
     <div className="topic-v2">
       <section className="era">
         <div className="era-inner">
-          {cases && cases.length > 6 && <CaseMenu cases={cases} id={id} />}
+          {t.generated ? (
+            <nav className="era-menu" aria-label="返回">
+              <Link to="/" className="era-menu-back">
+                ← 回到银河
+              </Link>
+              <span className="lg-badge" title="AI 实时读回答生成，另一轮自动复核，没有经过人工检查">
+                实时生成 · 未经人工复核 · {t.generated.at.slice(0, 10)}
+              </span>
+            </nav>
+          ) : (
+            cases && cases.length > 6 && <CaseMenu cases={cases} id={id} />
+          )}
           {cases && cases.length > 1 && cases.length <= 6 && (
             <nav className="era-cases" aria-label="切换案例">
               {cases.map((c) => (
@@ -208,7 +222,7 @@ export default function Topic() {
           )}
           <header className="era-head">
             <span className="era-eyebrow">
-              知乎原题 · {first.from}–{last.to} · {t.sample.total} 条回答
+              知乎原题 · {first.from}–{last.to} · {t.sample.total} 条回答{t.generated ? `（${t.generated.questionAnswers ? `全题 ${t.generated.questionAnswers.toLocaleString()} 条，` : ''}读了靠前的 ${t.generated.collectedAnswers} 条，AI 读完后保留）` : ''}
             </span>
             <h1>{t.topic.title}</h1>
             {t.spotlight && <p className="era-intro">{t.spotlight.summary}</p>}
@@ -266,6 +280,7 @@ export default function Topic() {
               </button>
             </div>
           </div>
+          <StanceYears key={id} t={t} year={year} onYear={gotoYear} onPick={setFocusStance} />
         </div>
       </section>
 
@@ -372,6 +387,7 @@ export default function Topic() {
                 />
               </section>
             )}
+            <AnswerSearch key={id} timeline={t} onOpen={setDrawer} />
             {keyFindings.length > 0 && (
               <section className="chapter" ref={chRef('findings')}>
                 <ChapterHead no={no('findings')} title="结论" note="由数据自动算出，只用样本够的时间段" />

@@ -1,0 +1,240 @@
+{
+  "note": "Codex 实测，2026-12-06 16:06 UTC，并行智算；摘句定位容错 + 排除放宽之后；费用按 2/8 元每百万 token 估算；代码版本 1910a97",
+  "topicId": "coder-35",
+  "model": "deepseek",
+  "modelName": "DeepSeek-V4.1-Flash-1017",
+  "listPages": 4,
+  "searchBudget": 8,
+  "seconds": {
+    "采集": 6.7,
+    "分类表": 2.3,
+    "标注": 23.7,
+    "复核": 10.5,
+    "转折点": 4.4,
+    "total": 48
+  },
+  "spent": {
+    "采集": {
+      "tokens": 0,
+      "yuan": 0
+    },
+    "分类表": {
+      "tokens": 5088,
+      "yuan": 0.0117
+    },
+    "标注": {
+      "tokens": 42449,
+      "yuan": 0.1901
+    },
+    "复核": {
+      "tokens": 16654,
+      "yuan": 0.0779
+    },
+    "转折点": {
+      "tokens": 4992,
+      "yuan": 0.0149
+    }
+  },
+  "usage": {
+    "tokens": 69183,
+    "reasoningTokens": 0,
+    "truncatedReplies": 0,
+    "thinkingParamRejected": [],
+    "yuan": 0.2946,
+    "calls": 28,
+    "provider": {
+      "deepseek": 28
+    }
+  },
+  "collect": {
+    "listCalls": 4,
+    "searchCalls": 4,
+    "questionAnswers": null,
+    "listed": 200,
+    "undated": 0,
+    "answers": 188,
+    "exactDates": 1,
+    "overlapWithManual": 145,
+    "yearAgreeWithManual": 1,
+    "textLength": {
+      "min": 20,
+      "median": 203,
+      "max": 1028
+    },
+    "perYear": {
+      "2014": 20,
+      "2015": 25,
+      "2016": 2,
+      "2017": 7,
+      "2018": 6,
+      "2019": 11,
+      "2020": 13,
+      "2021": 13,
+      "2022": 10,
+      "2023": 31,
+      "2024": 44,
+      "2025": 5,
+      "2026": 1
+    },
+    "stoppedAtCode": null
+  },
+  "label": {
+    "kept": 126,
+    "excluded": 62,
+    "excludedButManuallyLabeled": 30,
+    "excludedWhy": {
+      "failedOurChecks": {
+        "摘句在原文里找不到": 0,
+        "标签不在分类表内": 2,
+        "没有写出观点概括": 0,
+        "模型没有返回这一条": 10
+      },
+      "excludedByModel": 50,
+      "modelReasonsTop": [
+        "广告引流 ×7",
+        "只有反问或只有情绪 ×4",
+        "读完看不出立场 ×2",
+        "资讯汇总 ×2",
+        "资讯汇总、新闻转载 ×2",
+        "只有个人目标，无实质观点 ×1",
+        "只有反问和讽刺，无明确观点 ×1",
+        "只有情绪和反问，看不出明确立场 ×1",
+        "只有图片和书名，无观点 ×1",
+        "反问且离题，看不出明确立场 ×1"
+      ]
+    },
+    "overlap": 115,
+    "stanceAgree": 0.852,
+    "reasonAgree": 0.73,
+    "confusion_manualRows_aiCols": {
+      "keep": {
+        "keep": 45,
+        "crisis": 4,
+        "paths": 4
+      },
+      "crisis": {
+        "keep": 0,
+        "crisis": 25,
+        "paths": 0
+      },
+      "paths": {
+        "keep": 5,
+        "crisis": 4,
+        "paths": 28
+      }
+    }
+  },
+  "review": {
+    "kept": 122,
+    "secondPass": 126,
+    "agree": 121,
+    "adjudicated": 5,
+    "overlap": 111,
+    "stanceAgree": 0.865,
+    "reasonAgree": 0.739,
+    "confusion_manualRows_aiCols": {
+      "keep": {
+        "keep": 45,
+        "crisis": 3,
+        "paths": 3
+      },
+      "crisis": {
+        "keep": 0,
+        "crisis": 25,
+        "paths": 0
+      },
+      "paths": {
+        "keep": 5,
+        "crisis": 4,
+        "paths": 26
+      }
+    }
+  },
+  "proposedSchema": {
+    "shortTitle": "35岁程序员",
+    "stances": [
+      "能一直写下去（pos）",
+      "35岁危机是真的（neg）",
+      "看规划、转赛道（neutral）"
+    ],
+    "reasons": [
+      "经验与思维是优势",
+      "身边或国外的老程序员",
+      "招聘年龄线与裁员",
+      "体力家庭性价比",
+      "转管理、架构、讲师",
+      "转行、副业、创业",
+      "提前规划与积累"
+    ]
+  },
+  "manualSchema": {
+    "stances": [
+      "能一直写下去",
+      "35 岁危机是真的",
+      "转管理或换赛道"
+    ]
+  },
+  "story": {
+    "headline": "从「能一直写下去」到「35岁危机与转型」",
+    "turningPoints": [
+      "2019 危机论抬头",
+      "2021 转型成主流",
+      "2023 创业新说法",
+      "2025 副业与逼退"
+    ],
+    "gold": [
+      "35不是不能当程序员了，而是不能再混了！",
+      "看见大家拿国外举例，忍不住给大家一个活在中国的年近六十的还在编程第一线的实例，就是本人。",
+      "35岁，是程序员职业生涯的终局之战。",
+      "还是给大家分享下大龄程序员得几条出路吧： 写书：某一个领域技术过硬，完全可…",
+      "技术人转型比死磕代码更有出路。",
+      "程序员不是青春饭，焦虑才是。"
+    ],
+    "terms": {
+      "period": {
+        "2014-2017": [
+          "体力",
+          "年纪大",
+          "代码"
+        ],
+        "2018-2021": [
+          "失业",
+          "加班",
+          "收入",
+          "年轻"
+        ],
+        "2022-2026": [
+          "淘汰",
+          "危机",
+          "专家",
+          "滴滴",
+          "技能"
+        ]
+      },
+      "year": {
+        "2015": [
+          "体力",
+          "代码"
+        ],
+        "2021": [
+          "管理",
+          "项目",
+          "技术",
+          "代码"
+        ],
+        "2023": [
+          "创业",
+          "工资",
+          "架构",
+          "组长"
+        ],
+        "2024": [
+          "企业",
+          "员工",
+          "年轻人",
+          "门槛"
+        ]
+      }
+    }
+  }
+}

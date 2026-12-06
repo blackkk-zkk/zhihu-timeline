@@ -93,8 +93,8 @@ function approxTimes(entries) {
     .sort((left, right) => (left.id < right.id ? -1 : left.id > right.id ? 1 : 0));
   const times = new Map();
   for (const item of entries) {
-    if (item.createdAt) {
-      times.set(item.id, item.createdAt);
+    if (item.createdAt ?? item.approxAt) {
+      times.set(item.id, item.createdAt ?? item.approxAt); // approxAt：实时生成时已由全站参照表推算好的时间
       continue;
     }
     const id = BigInt(item.id);
@@ -251,6 +251,7 @@ function buildCase(definition, src) {
   const timeline = {
     topic: { id, title, questions: [{ id: questionId, title, url: questionUrl }] },
     spotlight: { summary: headline },
+    ...(definition.generated && { generated: definition.generated }),
     stances,
     buckets: { year, period: comparisonPeriods(entries, stances, periods) },
     reasons,
@@ -282,6 +283,7 @@ function buildCase(definition, src) {
   const collected = new Set([...Object.keys(answers), ...(collection?.additions ?? []).map((row) => row.id)]).size;
   const summary = {
     id, questionId, title, shortTitle, headline, tier: definition.tier, span: [from, to], total: entries.length, collected, stances,
+    ...(definition.generated && { generated: definition.generated }),
     pulse: yearPulse(timeline, year),
     buckets: year.map(({ key, n, status, counts }) => ({ key, n, status, counts })),
     // 首页卡片用：本题标为 featured 的金句，没有就取赞同数最高的一句
@@ -348,6 +350,31 @@ function galaxyCase(definition) {
       labelNotes: [
         '只收录这个知乎原题下的回答，按北京时间分年。没有发布时间的回答，按回答编号在已知时间的回答之间推算年份。',
         `全部样本由 AI 逐条读接口摘要，先写一句话概括，再标立场和理由。${audit.length ? `${audit.join('；')}。` : ''}${skipped}`,
+      ],
+    },
+  );
+}
+
+/**
+ * 实时生成的话题（server/livegen）：数据结构和 galaxy-topics.json 里的单题相同，但不经过人工修正层。
+ * definition.generated = { at, model, collectedAnswers, searchCalls, ... }，页面据此显示「实时生成 · 未经人工复核」。
+ */
+export function generatedCase(definition, data) {
+  const samples = data.samples.map((item) => Object.fromEntries(Object.entries(item).filter(([key, value]) => value !== null || key === 'textLength')));
+  const years = samples.map((item) => item.year);
+  const audit = data.audit;
+  return buildCase(
+    { ...definition, answers: [], headline: data.headline, turningPoints: data.turningPoints ?? [], periods: autoPeriods(Math.min(...years), Math.max(...years)), notes: [] },
+    {
+      samples,
+      periodTerms: data.periodTerms,
+      yearTerms: data.yearTerms,
+      gold: data.goldPicks ?? [],
+      yearCap: Math.max(1, ...Object.values(Object.groupBy(samples, (row) => row.year)).map((rows) => rows.length)),
+      generatedAt: definition.generated?.at,
+      labelNotes: [
+        '实时生成：读这道题回答列表里靠前的回答（知乎默认排序），再用搜索补样本少的年份；按北京时间分年。回答列表不给发布时间，由回答编号推算，页面上标「约」；搜索到的回答用接口给出的发布时间和赞同数。',
+        `AI 先读一批回答设计分类表，再逐条读接口摘要写一句话概括、标立场和理由；另一轮复核专门检查反话和概括与立场是否一致${audit ? `，复核 ${audit.secondPass} 条，改标或剔除 ${audit.adjudicated} 条` : ''}。没有经过人工检查。`,
       ],
     },
   );

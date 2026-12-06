@@ -3,8 +3,9 @@ import { Link, useNavigate } from 'react-router-dom';
 import { api } from '../api';
 import { Galaxy, NOW } from '../components/Galaxy';
 import { YearSliceView } from '../components/YearSlice';
-import { buildSlices } from '../lib/pulse';
+import { buildFeatured, buildSlices } from '../lib/pulse';
 import { MiniRiver } from '../components/MiniRiver';
+import { LiveGenCard } from '../components/LiveGenCard';
 import { ErrorBox, Loading } from '../components/ui';
 import { SAMPLED, TIER_LABEL, bigNumber, litDomains, zhihuQuestionUrl } from '../data/galaxy';
 import { useLoad } from '../lib/useLoad';
@@ -16,11 +17,11 @@ import { useLoad } from '../lib/useLoad';
 export default function Home() {
   const navigate = useNavigate();
   const { data, error, loading } = useLoad(() => api.listTopics(), []);
-  const [query, setQuery] = useState('');
   const [pinned, setPinned] = useState<string | null>(null);
   const [leaving, setLeaving] = useState<{ x: number; y: number } | null>(null);
-  // 时代切片：时间针所在的年份；没动过时停在此刻（最近一年）
+  // 时代切片：时间针所在的年份；没动过时停在此刻，下面展示「代表时刻」
   const slices = useMemo(() => buildSlices(data ?? [], 2011, Math.floor(NOW)), [data]);
+  const featured = useMemo(() => buildFeatured(data ?? []), [data]);
   const firstYear = slices.find((sl) => sl.picks.length >= 3)?.year ?? 2013;
   const lastYear = [...slices].reverse().find((sl) => sl.present)?.year ?? Math.floor(NOW);
   const [year, setYear] = useState<number | null>(null);
@@ -47,18 +48,12 @@ export default function Home() {
   const allLit = lit.length === all.length;
   const collected = (data ?? []).reduce((n, c) => n + (c.collected ?? c.total), 0);
   const byTopic = useMemo(() => new Map((data ?? []).map((s) => [s.id, s])), [data]);
-  const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const found = words.length ? all.filter((q) => words.some((w) => q.title.toLowerCase().includes(w))) : [];
 
   /** 点亮的问题：镜头朝它推进，再进入长河页 */
   function openTopic(id: string, at: { x: number; y: number }) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return navigate(`/topic/${id}`);
     setLeaving(at);
     window.setTimeout(() => navigate(`/topic/${id}`), 700);
-  }
-  function pick(q: (typeof all)[number]) {
-    if (q.topicId) navigate(`/topic/${q.topicId}`);
-    else setPinned(q.id);
   }
 
   return (
@@ -72,34 +67,9 @@ export default function Home() {
               把知乎上的问题按时间铺成一条银河：从 2011 年流到此刻，分成 {domains.length} 个领域、{all.length} 个问题{collected > 0 && `，共 ${collected.toLocaleString('zh-CN')} 条回答`}。每道题按年挑出高赞回答，由 AI 逐条读过、标了立场。点进任意一缕，看每一年的人怎么回答同一个问题。
             </p>
           </div>
-          <form
-            className="gx-search"
-            role="search"
-            onSubmit={(e) => {
-              e.preventDefault();
-              if (found.length === 1) pick(found[0]);
-            }}
-          >
-            <input
-              value={query}
-              onChange={(e) => {
-                setQuery(e.target.value);
-                setPinned(null);
-              }}
-              placeholder="搜一个问题：房价、程序员、彩礼……"
-              aria-label="在银河里搜索问题"
-            />
-            {words.length > 0 && (
-              <div className="gx-found" aria-live="polite">
-                {found.length ? `找到 ${found.length} 个问题` : '银河里还没有这个问题'}
-                {found.slice(0, 6).map((q) => (
-                  <button key={q.id} type="button" className={q.topicId ? 'lit' : ''} onClick={() => pick(q)}>
-                    {q.title}
-                  </button>
-                ))}
-              </div>
-            )}
-          </form>
+          <div className="gx-side">
+            <LiveGenCard />
+          </div>
         </div>
 
         <div className={`gx-stage${leaving ? ' leaving' : ''}`} style={leaving ? { transformOrigin: `${leaving.x}px ${leaving.y}px` } : undefined}>
@@ -108,7 +78,7 @@ export default function Home() {
           {data && (
             <Galaxy
               summaries={data}
-              query={query}
+              query=""
               pinned={pinned}
               onPin={setPinned}
               onOpenTopic={openTopic}
@@ -124,6 +94,11 @@ export default function Home() {
             <YearSliceView
               slice={slice}
               active={year !== null}
+              featured={featured}
+              onNow={() => {
+                setPlaying(false);
+                setYear(null);
+              }}
               playing={playing}
               first={firstYear}
               last={lastYear}

@@ -104,7 +104,18 @@ export interface OtherAnswer {
   quote: string;
 }
 
+/** 实时生成的话题才有：生成时间、搜索次数、采集到的回答数、用到的模型 */
+export interface GeneratedInfo {
+  at: string;
+  listCalls?: number;
+  searchCalls: number;
+  collectedAnswers: number;
+  questionAnswers?: number | null; // 这道题在知乎上的回答总数
+  models: Record<string, number>;
+}
+
 export interface Timeline {
+  generated?: GeneratedInfo;
   topic: { id: string; title: string; questions: QuestionRef[] };
   spotlight?: { summary: string };
   stances: Stance[];
@@ -127,6 +138,7 @@ export interface Timeline {
 
 /** GET /api/topics 的列表项，首页卡片用 */
 export interface TopicSummary {
+  generated?: GeneratedInfo;
   collected?: number; // 这题已采集的回答数（含没标立场的）
   id: string;
   questionId?: string; // 知乎问题 id，首页银河按它点亮
