@@ -1,0 +1,41 @@
+/* 设计变量：颜色、字体、间距、圆角。改主题只改这里（图表配色同步改 src/lib/palette.ts） */
+:root {
+  /* 底色与文字 */
+  --bg: #f3f1ec; /* 暖白纸面：下半页浅色区 */
+  --surface: #fffdf9;
+  --surface-2: #f8f6f1;
+  --ink: #1c1b18;
+  --ink-2: #5d5950;
+  --ink-3: #8f897d;
+  --line: #e5e0d5;
+  --line-strong: #d6cfc1;
+
+  /* 品牌与立场 */
+  /* 暗场：米白主色 + 金色（只表示「此刻」和需要强调的那一下） */
+  --cream: #e6e2d8;
+  --gold: #e2b85a;
+
+  --brand: #1772f6;
+  --brand-ink: #0d4fb8;
+  --brand-soft: #e9f1fe;
+  --pos: #1772f6;
+  --neg: #f0662e;
+  --neutral: #a3acba;
+
+  /* 状态 */
+  --warn: #b45309;
+  --warn-soft: #fef4e6;
+
+  /* 字体：只用系统字体，不引外部字体（国内网络下外部字体常加载失败） */
+  --font: 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --serif: 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif; /* 金句用宋体，和界面文字拉开层次 */
+  --mono: 'SF Mono', 'JetBrains Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* 尺寸 */
+  --radius: 14px;
+  --radius-sm: 8px;
+  --gap: 24px;
+  --page: 1200px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 6px 20px rgba(16, 24, 40, 0.06);
+  --shadow-lift: 0 2px 4px rgba(16, 24, 40, 0.06), 0 12px 32px rgba(16, 24, 40, 0.1);
+}
