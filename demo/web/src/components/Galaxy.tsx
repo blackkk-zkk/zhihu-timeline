@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Stance, TopicSummary } from '../types';
 import type { YearSlice } from '../lib/pulse';
-import { DOMAINS, GALAXY_START, SAMPLED, TIER_LABEL, bigNumber, yearOf, zhihuQuestionUrl, type GalaxyQuestion } from '../data/galaxy';
+import { DOMAINS, GALAXY_START, SAMPLED, TIER_LABEL, bigNumber, yearOf, zhihuQuestionUrl, type GalaxyQuestion, FEATURED_QUESTIONS } from '../data/galaxy';
+
+const FEATURED = new Set(FEATURED_QUESTIONS);
 
 /**
  * 首页的大银河。
@@ -350,6 +352,7 @@ export function Galaxy({ summaries, query, pinned, onPin, onOpenTopic, slices, y
         else if (f.arm !== null) target = th.arm === f.arm ? 1.5 : 0.25;
         else if (f.match) target = f.match.has(th.q.id) ? hot : 0.15;
         else if (sl.picks.size) target = sl.picks.has(th.q.id) ? 1.8 : 0.5;
+        else if (!sl.active) target = FEATURED.has(th.q.id) ? 1.45 : 0.8; // 默认状态：代表性问题的那几缕更亮
         thMul[i] += (target - thMul[i]) * k;
       });
       L.arms.forEach((_, a) => {
@@ -472,12 +475,12 @@ export function Galaxy({ summaries, query, pinned, onPin, onOpenTopic, slices, y
     return d + `L${L.X(NOW).toFixed(1)} ${L.yThread(th, NOW).toFixed(1)}`;
   };
   const shown = L.threads.find((th) => th.q.id === (hover?.id ?? pinned));
-  // 末端的名字：同一竖线上挤不下，按「正在看的 > 重点 > 其余」依次放，上下至少隔 14 像素
+  // 末端的名字：默认只标代表性问题（FEATURED_QUESTIONS），再加上正在看的那道；同一竖线上挤不下时上下至少隔 14 像素
   const labeled = new Set<string>();
   {
     const placed: number[] = [];
-    const rank = (th: Thread) => (shown?.q.id === th.q.id || match?.has(th.q.id) ? 0 : th.q.tier ? 1 : 2);
-    for (const th of L.threads.filter((t) => t.summary).sort((a, b) => rank(a) - rank(b))) {
+    const rank = (th: Thread) => (shown?.q.id === th.q.id || match?.has(th.q.id) ? 0 : FEATURED.has(th.q.id) ? 1 : 9);
+    for (const th of L.threads.filter((t) => t.summary && rank(t) < 9).sort((a, b) => rank(a) - rank(b))) {
       const y = L.yThread(th, NOW);
       if (placed.every((p) => Math.abs(p - y) >= 14)) {
         placed.push(y);

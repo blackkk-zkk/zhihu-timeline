@@ -1,0 +1,204 @@
+{
+  "note": "Codex 实测，2026-12-06 15:53 UTC，并行智算；采集=回答列表 4 页 + 搜索；费用按 2/8 元每百万 token 估算（并行智算实际价格未核实）；代码版本 945b228",
+  "topicId": "no-marriage",
+  "model": "deepseek",
+  "modelName": "DeepSeek-V4.1-Flash-1017",
+  "listPages": 4,
+  "searchBudget": 8,
+  "seconds": {
+    "采集": 7.1,
+    "分类表": 4.6,
+    "标注": 17.8,
+    "复核": 8.4,
+    "转折点": 3.8,
+    "total": 42
+  },
+  "spent": {
+    "采集": {
+      "tokens": 0,
+      "yuan": 0
+    },
+    "分类表": {
+      "tokens": 10472,
+      "yuan": 0.024
+    },
+    "标注": {
+      "tokens": 42459,
+      "yuan": 0.1597
+    },
+    "复核": {
+      "tokens": 11073,
+      "yuan": 0.0534
+    },
+    "转折点": {
+      "tokens": 2783,
+      "yuan": 0.0101
+    }
+  },
+  "usage": {
+    "tokens": 66787,
+    "reasoningTokens": 0,
+    "truncatedReplies": 0,
+    "thinkingParamRejected": [],
+    "yuan": 0.2472,
+    "calls": 26,
+    "provider": {
+      "deepseek": 26
+    }
+  },
+  "collect": {
+    "listCalls": 4,
+    "searchCalls": 4,
+    "questionAnswers": null,
+    "listed": 200,
+    "undated": 0,
+    "answers": 186,
+    "exactDates": 1,
+    "overlapWithManual": 111,
+    "yearAgreeWithManual": 1,
+    "textLength": {
+      "min": 22,
+      "median": 200,
+      "max": 1054
+    },
+    "perYear": {
+      "2019": 3,
+      "2021": 1,
+      "2022": 11,
+      "2023": 18,
+      "2024": 93,
+      "2025": 53,
+      "2026": 7
+    },
+    "stoppedAtCode": null
+  },
+  "label": {
+    "kept": 80,
+    "excluded": 106,
+    "excludedButManuallyLabeled": 54,
+    "overlap": 57,
+    "stanceAgree": 0.807,
+    "reasonAgree": 0.684,
+    "confusion_manualRows_aiCols": {
+      "choice": {
+        "choice": 9,
+        "cost": 0,
+        "risk": 1
+      },
+      "cost": {
+        "choice": 1,
+        "cost": 17,
+        "risk": 2
+      },
+      "risk": {
+        "choice": 3,
+        "cost": 4,
+        "risk": 20
+      }
+    }
+  },
+  "review": {
+    "kept": 71,
+    "secondPass": 80,
+    "agree": 71,
+    "adjudicated": 9,
+    "overlap": 51,
+    "stanceAgree": 0.843,
+    "reasonAgree": 0.725,
+    "confusion_manualRows_aiCols": {
+      "choice": {
+        "choice": 9,
+        "cost": 0,
+        "risk": 0
+      },
+      "cost": {
+        "choice": 1,
+        "cost": 16,
+        "risk": 0
+      },
+      "risk": {
+        "choice": 3,
+        "cost": 4,
+        "risk": 18
+      }
+    }
+  },
+  "proposedSchema": {
+    "shortTitle": "年轻人不结婚",
+    "stances": [
+      "单身更好（pos）",
+      "结不起（neg）",
+      "不敢结（neutral）"
+    ],
+    "reasons": [
+      "一个人也过得好",
+      "自由与自我",
+      "彩礼房车酒席",
+      "收入与工作压力",
+      "怕遇人不淑、离婚",
+      "原生家庭与育儿"
+    ]
+  },
+  "manualSchema": {
+    "stances": [
+      "不需要",
+      "结不起",
+      "不敢"
+    ]
+  },
+  "story": {
+    "headline": "从结不起到不敢与不需要，年轻人对婚姻从经济焦虑转向关系恐惧与自我选择",
+    "turningPoints": [
+      "2022 不敢成主因",
+      "2023 不需要兴起",
+      "2025 不敢再居首"
+    ],
+    "gold": [
+      "再加上要有能力，物力，财力，等等的支撑，很多年轻人没有，所以才不想。",
+      "害怕遇到我爸那样性格的人 不想成为我妈那样的女人",
+      "现在养活自己的难度是2，结婚的难度是10。而几十年前养活自己的难度是6，结婚的难度是7。",
+      "我今天还不得不干了全天的家务（其中：男人制造了80%的家务），还得买菜煮饭洗碗，这个点刚收拾完并洗完男人的臭袜子。",
+      "如今女性完全拥有独立谋生的能力，独身也能把生活经营得丰盈自在，根本不必勉强自己踏入婚姻。"
+    ],
+    "terms": {
+      "period": {
+        "2019-2024": [
+          "房子",
+          "不起",
+          "父母",
+          "幸福",
+          "以为",
+          "我爸"
+        ],
+        "2025-2026": [
+          "家务",
+          "女人",
+          "男人",
+          "婚姻",
+          "付出",
+          "赚钱",
+          "独立",
+          "收入"
+        ]
+      },
+      "year": {
+        "2024": [
+          "生子",
+          "不起",
+          "离婚",
+          "经济",
+          "男性",
+          "女性"
+        ],
+        "2025": [
+          "女人",
+          "男人",
+          "赚钱",
+          "付出",
+          "收入",
+          "恋爱"
+        ]
+      }
+    }
+  }
+}

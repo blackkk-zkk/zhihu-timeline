@@ -15,7 +15,7 @@ interface Props {
   sub?: ReactNode;
   answers: AnswerRef[];
   stances: Stance[];
-  term?: string; // 高亮的词（时代词汇）
+  term?: string; // 高亮的词（时代词汇，或题内搜索的关键词）
   excerpts?: Record<string, string>; // 按回答 id 指定的摘录：quote 里没有这个词时用
   onLocate: (id: string) => void;
   onClose: () => void;
@@ -69,7 +69,12 @@ export function EvidenceDrawer({ title, sub, answers, stances, term, excerpts, o
             </span>
           )}
         </div>
-        {gist && <p className="evidence-gist">{gist}</p>}
+        {gist && (
+          <p className="evidence-gist">
+            {term && gist.includes(term) && !shown.includes(term) && <small>只在 AI 概括里出现 · </small>}
+            {highlight(gist, term)}
+          </p>
+        )}
         <blockquote className={gist ? 'secondary' : ''}>{highlight(shown, term)}</blockquote>
         <div className="evidence-actions">
           <button

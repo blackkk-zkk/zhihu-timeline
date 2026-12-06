@@ -1,0 +1,232 @@
+{
+  "note": "Codex 实测，2026-12-06 15:53 UTC，并行智算；采集=回答列表 4 页 + 搜索；费用按 2/8 元每百万 token 估算（并行智算实际价格未核实）；代码版本 945b228",
+  "topicId": "coder-35",
+  "model": "deepseek",
+  "modelName": "DeepSeek-V4.1-Flash-1017",
+  "listPages": 4,
+  "searchBudget": 8,
+  "seconds": {
+    "采集": 7.5,
+    "分类表": 2.4,
+    "标注": 18.2,
+    "复核": 6.1,
+    "转折点": 4.3,
+    "total": 39
+  },
+  "spent": {
+    "采集": {
+      "tokens": 0,
+      "yuan": 0
+    },
+    "分类表": {
+      "tokens": 5087,
+      "yuan": 0.0117
+    },
+    "标注": {
+      "tokens": 40750,
+      "yuan": 0.1587
+    },
+    "复核": {
+      "tokens": 12599,
+      "yuan": 0.0585
+    },
+    "转折点": {
+      "tokens": 4745,
+      "yuan": 0.0146
+    }
+  },
+  "usage": {
+    "tokens": 63181,
+    "reasoningTokens": 0,
+    "truncatedReplies": 0,
+    "thinkingParamRejected": [],
+    "yuan": 0.2435,
+    "calls": 26,
+    "provider": {
+      "deepseek": 26
+    }
+  },
+  "collect": {
+    "listCalls": 4,
+    "searchCalls": 4,
+    "questionAnswers": null,
+    "listed": 200,
+    "undated": 0,
+    "answers": 188,
+    "exactDates": 1,
+    "overlapWithManual": 145,
+    "yearAgreeWithManual": 1,
+    "textLength": {
+      "min": 20,
+      "median": 203,
+      "max": 1028
+    },
+    "perYear": {
+      "2014": 20,
+      "2015": 25,
+      "2016": 2,
+      "2017": 7,
+      "2018": 6,
+      "2019": 11,
+      "2020": 13,
+      "2021": 13,
+      "2022": 10,
+      "2023": 31,
+      "2024": 44,
+      "2025": 5,
+      "2026": 1
+    },
+    "stoppedAtCode": null
+  },
+  "label": {
+    "kept": 98,
+    "excluded": 90,
+    "excludedButManuallyLabeled": 58,
+    "overlap": 87,
+    "stanceAgree": 0.885,
+    "reasonAgree": 0.782,
+    "confusion_manualRows_aiCols": {
+      "keep": {
+        "keep": 43,
+        "crisis": 4,
+        "paths": 1
+      },
+      "crisis": {
+        "keep": 0,
+        "crisis": 15,
+        "paths": 0
+      },
+      "paths": {
+        "keep": 4,
+        "crisis": 1,
+        "paths": 19
+      }
+    }
+  },
+  "review": {
+    "kept": 97,
+    "secondPass": 98,
+    "agree": 97,
+    "adjudicated": 1,
+    "overlap": 86,
+    "stanceAgree": 0.895,
+    "reasonAgree": 0.791,
+    "confusion_manualRows_aiCols": {
+      "keep": {
+        "keep": 43,
+        "crisis": 3,
+        "paths": 1
+      },
+      "crisis": {
+        "keep": 0,
+        "crisis": 15,
+        "paths": 0
+      },
+      "paths": {
+        "keep": 4,
+        "crisis": 1,
+        "paths": 19
+      }
+    }
+  },
+  "proposedSchema": {
+    "shortTitle": "35岁程序员",
+    "stances": [
+      "不是青春饭（pos）",
+      "35岁危机是真的（neg）",
+      "看规划找出路（neutral）"
+    ],
+    "reasons": [
+      "经验与积累是优势",
+      "身边或国外老程序员",
+      "招聘年龄线与裁员",
+      "体力家庭性价比",
+      "转管理或架构",
+      "转行副业创业",
+      "提前规划与布局"
+    ]
+  },
+  "manualSchema": {
+    "stances": [
+      "能一直写下去",
+      "35 岁危机是真的",
+      "转管理或换赛道"
+    ]
+  },
+  "story": {
+    "headline": "从「35岁后照样写代码」到「35岁是优化红线」",
+    "turningPoints": [
+      "2015 大龄程序员现身说法",
+      "2019 危机论首次过半",
+      "2021 转管理成主流选择",
+      "2024 危机年龄线前移"
+    ],
+    "gold": [
+      "看见大家拿国外举例，忍不住给大家一个活在中国的年近六十的还在编程第一线的实例，就是本人。",
+      "35不是不能当程序员了，而是不能再混了！",
+      "劳动力严重过剩，35岁不能加班的都被炒了，能力好点的可能能活到40岁",
+      "核心问题就一个：性价比出了问题，即我们能够提供的产出（或预期未来能够提供的产出）已经没有办法匹配当前的工资。",
+      "程序员不是青春饭，焦虑才是。 你能做到几岁，不取决于年龄，而取决于你走哪条路。"
+    ],
+    "terms": {
+      "period": {
+        "2014-2017": [
+          "年纪大",
+          "体力",
+          "代码",
+          "说法",
+          "设计",
+          "语言"
+        ],
+        "2018-2021": [
+          "继续",
+          "经理",
+          "加班",
+          "管理",
+          "架构",
+          "跳槽",
+          "精力",
+          "工资"
+        ],
+        "2022-2026": [
+          "选择",
+          "领域",
+          "管理层",
+          "压力",
+          "职业",
+          "团队",
+          "危机",
+          "技能",
+          "创业",
+          "淘汰"
+        ]
+      },
+      "year": {
+        "2015": [
+          "体力",
+          "高级"
+        ],
+        "2023": [
+          "团队",
+          "工资",
+          "领域",
+          "创业",
+          "技术",
+          "晋升",
+          "突破"
+        ],
+        "2024": [
+          "招聘",
+          "选择",
+          "职业",
+          "年龄",
+          "行业",
+          "技术",
+          "门槛",
+          "淘汰",
+          "危机"
+        ]
+      }
+    }
+  }
+}

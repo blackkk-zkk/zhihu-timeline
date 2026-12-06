@@ -1,7 +1,8 @@
 node_modules/
-**/demo/web/dist/
-**/demo/preview/
-**/demo/static-site/
+demo/web/dist/
+demo/preview/
+demo/static-site/
+server/data/generated/
 .env*
 !.env.example
 *.local.*
